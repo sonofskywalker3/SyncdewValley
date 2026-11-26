@@ -111,3 +111,7 @@ The `check-updates` command queries the [SMAPI mod compatibility API](https://sm
 - GitHub release update keys
 - Mods with JSON comments (GMCM, StardewUI)
 - Nested sub-mods (SVE's `[CP]` and `[FTM]` folders)
+
+## AI disclosure
+
+I design my tools and test them, but I'm not a programmer: the code and these docs were written with Claude Code (Anthropic), under my direction, and checked by me on my own devices. SyncdewValley contains no artwork and no game content.
